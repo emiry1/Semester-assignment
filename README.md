@@ -58,6 +58,9 @@ Arduino IDE: install the library "DHT sensor library" by Adafruit (Tools > Manag
 Close the Arduino Serial Monitor. Only one program can use the COM port at a time.
 Node-RED: install the extra nodes listed in node-red/nodes.md:
 node-red-node-serialport
+@flowfuse/node-red-dashboard
+Start Node-RED with node-red, open http://localhost:1880, import node-red/flows.json, set the serial port in the serial node to your COM port, and click Deploy.
+Open the dashboard at http://localhost:1880/dashboard.
 
 Process and reflection
 
