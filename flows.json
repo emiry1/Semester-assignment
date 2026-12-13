@@ -1,0 +1,733 @@
+[
+    {
+        "id": "36e265a01c56693b",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "dbc7786f0f30d08c",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "COM3",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "054e78cd844f3bef",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "6034ba8d1a6b35df",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "2f37b2ab0534b967",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "054e78cd844f3bef",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "6034ba8d1a6b35df",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "c707708fde093a86",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "2f37b2ab0534b967",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "1b37a8bf5e13ddd7",
+        "type": "ui-theme",
+        "name": "Theme Name",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "d8d332ec2c034216",
+        "type": "ui-page",
+        "name": "Live view",
+        "ui": "054e78cd844f3bef",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "1b37a8bf5e13ddd7",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "028d2cd7f3f23cb5",
+        "type": "ui-group",
+        "name": "Climate",
+        "page": "d8d332ec2c034216",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "91b4913bc36fc49f",
+        "type": "serial in",
+        "z": "36e265a01c56693b",
+        "name": "",
+        "serial": "dbc7786f0f30d08c",
+        "x": 250,
+        "y": 240,
+        "wires": [
+            [
+                "a67d3df2f7d30574"
+            ]
+        ]
+    },
+    {
+        "id": "0ccc55a6fd3f5aa8",
+        "type": "debug",
+        "z": "36e265a01c56693b",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 280,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "a67d3df2f7d30574",
+        "type": "function",
+        "z": "36e265a01c56693b",
+        "name": "Parse",
+        "func": "// Expected line: T:22.4;H:43.0;L:228\nconst re = /^T:(-?\\d+(?:\\.\\d+)?);H:(\\d+(?:\\.\\d+)?);L:(\\d{1,4})$/;\nconst m = String(msg.payload).trim().match(re);\nif (!m) return null;                 // malformed lines are ignored\n\nconst temp = parseFloat(m[1]);\nconst hum = parseFloat(m[2]);\nconst raw = parseInt(m[3]);\nif (raw > 1023) return null;         // impossible for a 10-bit ADC\n\nconst pct = Math.round(raw / 1023 * 100);   // raw 0-1023 -> percent\n\nreturn [\n    { payload: temp, topic: \"temp\" },\n    { payload: hum, topic: \"hum\" },\n    { payload: raw, topic: \"raw\" },\n    { payload: pct, topic: \"light\" }\n];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 440,
+        "wires": [
+            [
+                "a74aeac5e8c8becc",
+                "79bc21cf87d8659d",
+                "9886dc1f47a4b769",
+                "8a6f50d3b5f8efa3",
+                "4f533b39e75fa092"
+            ],
+            [
+                "d08ef1d5aabcec19",
+                "7b033241a03b4b03"
+            ],
+            [
+                "ff2f669c4d5ffcc2",
+                "ee611df4a79efdc1"
+            ],
+            [
+                "77f599c425ec0312",
+                "f5c466d29bb64732"
+            ]
+        ]
+    },
+    {
+        "id": "a74aeac5e8c8becc",
+        "type": "debug",
+        "z": "36e265a01c56693b",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 200,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "d08ef1d5aabcec19",
+        "type": "debug",
+        "z": "36e265a01c56693b",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 200,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "ff2f669c4d5ffcc2",
+        "type": "debug",
+        "z": "36e265a01c56693b",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "77f599c425ec0312",
+        "type": "debug",
+        "z": "36e265a01c56693b",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "79bc21cf87d8659d",
+        "type": "ui-gauge",
+        "z": "36e265a01c56693b",
+        "name": "",
+        "group": "028d2cd7f3f23cb5",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "28",
+                "color": "#c81e1e",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "40",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 490,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9886dc1f47a4b769",
+        "type": "ui-chart",
+        "z": "36e265a01c56693b",
+        "group": "028d2cd7f3f23cb5",
+        "name": "",
+        "label": "Temperature history",
+        "order": 3,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 600,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7b033241a03b4b03",
+        "type": "ui-gauge",
+        "z": "36e265a01c56693b",
+        "name": "",
+        "group": "028d2cd7f3f23cb5",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humidity",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 680,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ee611df4a79efdc1",
+        "type": "ui-text",
+        "z": "36e265a01c56693b",
+        "group": "028d2cd7f3f23cb5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Light raw (0-1023)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 730,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "f5c466d29bb64732",
+        "type": "ui-gauge",
+        "z": "36e265a01c56693b",
+        "name": "",
+        "group": "028d2cd7f3f23cb5",
+        "order": 0,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Light",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 670,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8a6f50d3b5f8efa3",
+        "type": "function",
+        "z": "36e265a01c56693b",
+        "name": "Temperature stats",
+        "func": "// Keep the last N temperature readings and compute min, max and average\nconst N = 20;\nlet buf = context.get('buf') || [];\nbuf.push(msg.payload);\nif (buf.length > N) buf.shift();     // drop the oldest reading\ncontext.set('buf', buf);\n\nconst min = Math.min(...buf);\nconst max = Math.max(...buf);\nconst avg = buf.reduce((a, b) => a + b, 0) / buf.length;\n\nreturn [\n    { payload: min },\n    { payload: max },\n    { payload: Number(avg.toFixed(1)) }\n];",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 200,
+        "wires": [
+            [
+                "4b16bf0fdfd00266"
+            ],
+            [
+                "e0202324801b9af5"
+            ],
+            [
+                "6d78da96b1a7b614"
+            ]
+        ]
+    },
+    {
+        "id": "4b16bf0fdfd00266",
+        "type": "ui-text",
+        "z": "36e265a01c56693b",
+        "group": "028d2cd7f3f23cb5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Min temp (last 20)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 870,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "e0202324801b9af5",
+        "type": "ui-text",
+        "z": "36e265a01c56693b",
+        "group": "028d2cd7f3f23cb5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Mx temp (last 20)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 870,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "6d78da96b1a7b614",
+        "type": "ui-text",
+        "z": "36e265a01c56693b",
+        "group": "028d2cd7f3f23cb5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Average temp (last 20)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 880,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "4f533b39e75fa092",
+        "type": "function",
+        "z": "36e265a01c56693b",
+        "name": "Temp alert",
+        "func": "if (msg.topic !== \"temp\") return null;   // only react to temperature messages\nconst LIMIT = 28;\nconst wasHigh = context.get('high') || false;\nconst isHigh = msg.payload > LIMIT;\ncontext.set('high', isHigh);\n\n// only alert when the temperature crosses the limit, not every 2 s\nif (isHigh && !wasHigh) {\n  msg.payload = \"Too warm to study: \" + msg.payload + \" °C - open a window!\";\n  return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 810,
+        "y": 600,
+        "wires": [
+            [
+                "79d371b4c4287371"
+            ]
+        ]
+    },
+    {
+        "id": "79d371b4c4287371",
+        "type": "ui-notification",
+        "z": "36e265a01c56693b",
+        "ui": "054e78cd844f3bef",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "showInput": false,
+        "inputType": "text",
+        "inputLabel": "",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 910,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "53635d4f60f249bb",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-serialport": "2.1.1",
+            "@flowfuse/node-red-dashboard": "1.39.0"
+        }
+    }
+]
